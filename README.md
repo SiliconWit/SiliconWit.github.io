@@ -4,8 +4,8 @@ Source for the SiliconWit GitHub Pages landing at https://siliconwit.github.io.
 
 The page links out to the two main SiliconWit surfaces and to project docs hosted under this org:
 
-- https://siliconwit.com (learning hub: courses, research, blog)
-- https://siliconwit.io (IoT/AIoT operations platform)
+- https://siliconwit.com (monitoring and courses)
+- https://siliconwit.io (your devices, alerts and records)
 - https://siliconwit.github.io/deeps/ (DEEPS docs)
 - https://siliconwit.github.io/siwit-seal-releases/ (SiliconWit Seal releases)
 
